@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8f1832">
+<title>Memo ♡ Ayooia — حكايتنا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="petals" aria-hidden="true"></div>
+<section id="lockScreen" class="screen lock-screen">
+  <div class="lock-card">
+    <div class="tiny-flower">✿</div>
+    <p class="eyebrow">A LITTLE PLACE MADE FOR YOU</p>
+    <h1>لـ Ayooia <span>♡</span></h1>
+    <p class="lock-copy">في حكايات مينفعش يشوفها غير أصحابها...</p>
+    <label for="password">اكتبي تاريخ ميلادك عشان تفتحي حكايتنا</label>
+    <div class="password-wrap"><input id="password" type="password" inputmode="numeric" placeholder="DDMMYYYY" autocomplete="off"><button id="unlockBtn">افتحي قلبي ♡</button></div>
+    <p id="error" class="error" aria-live="polite"></p>
+    <small>made with love · Memo</small>
+  </div>
+</section>
+
+<section id="bloomScreen" class="bloom-screen hidden" aria-label="ورود إلى حكايتنا">
+  <div class="real-flower-reveal" aria-hidden="true"></div>
+  <div class="bloom-message"><span>✿</span><p>كل الورد ده.. ميكفيش جمالك</p><small>FOR MY AYOOIA ♡</small></div>
+</section>
+
+<section id="introScreen" class="screen intro-screen hidden">
+  <div class="intro-glow"></div>
+  <p class="eyebrow">TO MY FAVORITE PERSON</p>
+  <h1>يا أجمل صدفة في عمري</h1>
+  <p class="intro-sub">فيه حاجة صغيرة مستنياكي...</p>
+  <button id="openEnvelope" class="envelope-button" aria-label="افتحي الظرف">
+    <span class="envelope">💌</span><span class="tap">اضغطي على الظرف</span>
+  </button>
+  <div class="intro-foot">Memo <span>×</span> Ayooia</div>
+</section>
+
+<main id="mainSite" class="hidden">
+  <header class="topbar"><a href="#" class="brand">M <span>♡</span> A</a><span>OUR LITTLE UNIVERSE</span><a href="#letter" class="top-link">رسالة ليكي ↓</a></header>
+  <section class="hero">
+    <div class="hero-flower flower-a">✿</div><div class="hero-flower flower-b">❀</div>
+    <p class="eyebrow">A STORY WRITTEN IN LITTLE MOMENTS</p>
+    <h1>Memo <em>&</em> Ayooia</h1>
+    <p class="hero-ar">حكايتنا... وأجمل تفاصيل أيامي</p>
+    <div class="since"><span>♡</span><div>من يوم <b>1 أبريل 2026</b><br><small>والحكاية بتحلى كل يوم</small></div><span>♡</span></div>
+    <a href="#memories" class="scroll-cue">انزلي شوفي حكايتنا <span>↓</span></a>
+  </section>
+
+  <section class="intro-note paper">
+    <div class="stamp">FOR<br>YOU</div>
+    <p class="eyebrow">A NOTE FROM MEMO</p>
+    <h2>إلى عيون قلبي...</h2>
+    <p>مش عارف أبدأ منين، بس عارف إن وجودك في حياتي خلّى للحاجات الصغيرة معنى أكبر. عملتلك المكان ده عشان كل ما تدخليه تفتكري إن فيه قلب بيختارك كل يوم.</p>
+    <div class="signature">Your Memo ♡</div>
+  </section>
+
+  <section class="memory-map-section">
+    <div class="map-paper">
+      <div class="map-title"><div><p class="eyebrow">OUR LITTLE WORLD</p><h2>Memory map</h2></div><span class="map-controls">−　+</span></div>
+      <div class="map-art">
+        <div class="map-path"></div>
+        <div class="map-pin pin-one"><img src="assets/memory-1.webp" alt=""><span>أول ذكرياتنا ♡</span></div>
+        <div class="map-pin pin-two"><img src="assets/memory-3.webp" alt=""><span>لحظتنا الحلوة</span></div>
+        <div class="map-pin pin-three"><img src="assets/memory-9.webp" alt=""><span>ضحكتنا سوا</span></div>
+        <div class="map-pin pin-four"><img src="assets/memory-12.webp" alt=""><span>إيدك في إيدي</span></div>
+        <span class="map-heart">♥</span><span class="map-flower">✿</span>
+      </div>
+      <p class="map-caption">كل مكان جمعنا.. بقى جزء من حكايتنا</p>
+    </div>
+  </section>
+<section class="favorite-person-section">
+    <div class="favorite-person-card">
+      <div class="favorite-video-wrap">
+        <video controls playsinline preload="metadata" poster="assets/favorite-person-poster.jpg">
+          <source src="assets/favorite-person-video.mp4" type="video/mp4">
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+      </div>
+      <div class="favorite-person-title" dir="ltr">
+        <span class="favorite-script">Favorite</span>
+        <span class="favorite-script second-line">person</span>
+        <span class="favorite-heart">♡</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="memories" class="memories section">
+    <div class="section-head"><p class="eyebrow">OUR MEMORY WALL</p><h2>لحظات صغيرة، حب كبير</h2><p>كل صورة هنا وراها حكاية بحب أعيشها من جديد.</p></div>
+    <div class="photo-grid">
+      <figure class="photo photo-tall"><img src="assets/memory-1.webp" alt="ذكرى جميلة لنا"><figcaption>أحلى خروجة... عشان كنتي معايا ♡</figcaption></figure>
+      <figure class="photo photo-wide"><img src="assets/memory-2.webp" alt="ذكرى لنا"><figcaption>ضحكتك أحلى تفصيلة في اليوم</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-3.webp" alt="ظلالنا معًا"><figcaption>حتى ضلنا بيحكي حكايتنا</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-4.webp" alt="صورة مرحة لنا"><figcaption>أحلى شقاوة مع أحلى واحدة</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-5.webp" alt="تفاصيل أيدينا"><figcaption>إيدك في إيدي... وقلبي مطمن</figcaption></figure>
+      <figure class="photo photo-wide"><img src="assets/memory-6.webp" alt="نمشي معًا"><figcaption>نفسي كل مشاويري تبقى معاكي</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-7.webp" alt="صورة سيلفي لنا"><figcaption>أحلى وشين في صورة واحدة ♡</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-8.webp" alt="ذكرى معًا"><figcaption>ضحكتك بتنوّر المكان</figcaption></figure>
+      <figure class="photo photo-wide"><img src="assets/memory-9.webp" alt="لحظة جميلة معًا"><figcaption>تفاصيل اليوم اللي نفسي ما تنتهيش</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-10.webp" alt="صورة لنا معًا"><figcaption>كل مرة بشوفك فيها بحبك أكتر</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-11.webp" alt="لحظة نتشاركها"><figcaption>قربك هو مكاني المفضل</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-12.webp" alt="أيدينا معًا"><figcaption>إيدك في إيدي دايمًا</figcaption></figure>
+      <figure class="photo photo-wide"><img src="assets/memory-13.webp" alt="ذكرى جميلة"><figcaption>حكايات كتير لسه مستنيانا</figcaption></figure>
+      <figure class="photo"><img src="assets/memory-14.webp" alt="صورة قريبة لنا"><figcaption>وأجمل صدفة كانت إنتِ</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="counter-section">
+    <p class="eyebrow">AND THE STORY GOES ON</p><h2>بقالنا في الحكاية</h2>
+    <div class="counter" id="counter"><div><b id="days">—</b><span>يوم</span></div><i>♡</i><div><b id="hours">—</b><span>ساعة</span></div><i>♡</i><div><b id="minutes">—</b><span>دقيقة</span></div></div>
+    <p>وكل يوم جاي نفسي يكون معاكي ❤️</p>
+  </section>
+
+  <section id="letter" class="letter-section">
+    <div class="love-letter-scene">
+      <div class="letter-photo"><img src="assets/memory-1.webp" alt="ذكرى Memo و Ayooia"><span>Memo & Ayooia ♡</span></div>
+      <div class="letter-flower" aria-hidden="true">✿</div>
+      <div class="letter-butterfly" aria-hidden="true">🦋</div>
+      <div class="love-letter-heading"><span class="hash">#</span><span class="script-love">Love</span><b>letter</b></div>
+      <article class="letter-card">
+        <div class="letter-lace">
+          <div class="letter-paper">
+            <div class="letter-top"><span>♡ A LETTER FOR AYOOIA ♡</span><span>01 / ∞</span></div>
+            <h2>يا Ayooia،</h2>
+            <p class="poem">يا ليتَ الزمانَ يقفُ قليلًا، لنعيشَ معًا حلمًا جميلًا طويلًا.<br>
+            فما عادَ يغريني من العمرِ شيء، سوى أن أراكِ في كلِّ حينٍ وليل.<br>
+            وإن مرّتِ الأيامُ واشتدَّ بنا العمر، سأبقى أحبكِ كأننا التقينا للتو.<br>
+            فأنتِ حكايةُ عمري وأجملُ أقداري، وأنتِ البدايةُ، وأنتِ آخرُ انتظاري.</p>
+            <p class="poem strong-poem">وإن خُيّرتُ بين ألفِ عمرٍ وعمر، لاخترتُ عمرًا واحدًا... أكونُ فيه معكِ. ❤️</p>
+            <div class="letter-sign">بحبك،<br><b>Memo</b> ♡</div>
+          </div>
+        </div>
+      </article>
+      <div class="letter-envelope" aria-hidden="true"></div>
+      <p class="letter-bottom-note">From Memo, with all my love ♡</p>
+    </div>
+  </section>
+
+  <section class="final-section">
+    <div class="big-heart">♡</div><p class="eyebrow">MY FAVORITE CHAPTER</p>
+    <h2>لسه أجمل حكاياتنا جاية</h2>
+    <p>كل اللي نفسي فيه إننا نفضل نختار بعض، مهما الأيام اتغيرت.</p>
+    <div class="final-names">Memo <span>♥</span> Ayooia</div>
+    <button id="surpriseBtn" class="surprise-btn">اضغطي هنا لو بتحبيني ♡</button>
+    <p id="surprise" class="surprise hidden">وأنا بحبك أكتر مما الكلام يقدر يوصف! 🌷</p>
+  </section>
+  <footer>صُنع بكل الحب · Memo for Ayooia · 2026</footer>
+</main>
+<script src="script.js"></script>
+</body></html>
